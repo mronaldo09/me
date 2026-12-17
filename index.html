@@ -1,437 +1,154 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Muhammad Ronaldo - Full Stack Developer & Educator</title>
-    <meta name="description" content="Experienced Full Stack Developer with 4+ years building scalable web applications. Specialized in Laravel, Vue.js, and teaching coding to the next generation.">
-    <meta name="keywords" content="Full Stack Developer, Laravel, Vue.js, Web Development, Python Tutor, Roblox Lua">
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <link rel="stylesheet" href="styles/style.css">
-    <link rel="stylesheet" href="styles/game.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e6e9ef">
+    <title>Ronaldo — Full-Stack Developer</title>
+    <meta name="description" content="Ronaldo, Full-Stack Developer di Bandar Lampung. Sejak 2021 mengembangkan aplikasi bisnis, membangun website, dan mengintegrasikan sistem.">
+    <link rel="canonical" href="https://mronaldo09.github.io/me/">
+    <link rel="alternate" hreflang="id" href="https://mronaldo09.github.io/me/">
+    <link rel="alternate" hreflang="en" href="https://mronaldo09.github.io/me/en/">
+    <link rel="alternate" hreflang="x-default" href="https://mronaldo09.github.io/me/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ronaldo — Full-Stack Developer">
+    <meta property="og:description" content="Ronaldo, Full-Stack Developer di Bandar Lampung. Sejak 2021 mengembangkan aplikasi bisnis, membangun website, dan mengintegrasikan sistem.">
+    <meta property="og:url" content="https://mronaldo09.github.io/me/">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:image" content="https://mronaldo09.github.io/me/img/me.JPG">
+    <meta property="og:image:width" content="912">
+    <meta property="og:image:height" content="1115">
+    <meta property="og:image:alt" content="Ronaldo">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="./img/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles/style.css">
+    <script src="./scripts/script.js" defer></script>
 </head>
-
-<body>
-    <nav class="navbar">
-        <div class="navbar-content">
-            <a href="#home" class="logo">
-                <i class="fas fa-rocket"></i> Ronaldo
-            </a>
-            
-            <button class="mobile-menu-btn" id="mobile-toggle">
-                <i class="fas fa-bars"></i>
-            </button>
-
-            <ul class="nav-links" id="nav-menu">
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#playground" class="nav-link">Mini Game</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <a href="#contact" class="cta-button">Let's Talk</a>
-        </div>
-    </nav>
-
-    <!-- ============ HERO SECTION ============ -->
-    <section class="hero" id="about">
-        <div class="hero-content">
-            <div class="hero-text">
-                <h1>
-                    Transforming Ideas into 
-                    <span class="highlight">Powerful Digital Solutions</span>
-                </h1>
-                <p>
-                    Full-stack developer with 5+ years of expertise building scalable web applications. 
-                    Passionate about clean code, innovative solutions, and mentoring the next generation 
-                    of developers. Let's create something extraordinary together.
-                </p>
-                
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">
-                        <i class="fas fa-envelope"></i> Get In Touch
-                    </a>
-                    <a href="#projects" class="btn btn-secondary">
-                        <i class="fas fa-briefcase"></i> View My Work
-                    </a>
+<body id="home" data-preferred-edition="./en/index.html">
+    <a class="skip-link" href="#main">Lewati ke konten</a>
+    <header class="site-header">
+        <div class="shell nav-bar">
+            <a class="brand" href="#home" aria-label="R · Ronaldo"><span class="brand-mark" aria-hidden="true">R<span>.</span></span><span>Ronaldo</span></a>
+            <nav class="main-nav" aria-label="Layanan / Proyek / Tentang"><a href="#projects">Proyek</a><a href="#services">Layanan</a><a href="#about">Tentang</a></nav>
+            <div class="nav-actions">
+                <div class="languages" aria-label="Bahasa" role="group">
+                    <span aria-current="page">ID</span>
+                    <a data-language="en" href="./en/index.html" lang="en" hreflang="en" aria-label="EN – English">EN</a>
                 </div>
-
-                <div class="hero-stats">
-                    <div class="stat">
-                        <div class="stat-number">5+</div>
-                        <div class="stat-label">Years Experience</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-number">50+</div>
-                        <div class="stat-label">Projects & Features Delivered</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-number">100+</div>
-                        <div class="stat-label">Students Mentored</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="hero-image">
-                <div class="hero-image-wrapper">
-                    <img src="img/me.JPG" alt="Muhammad Ronaldo">
-                </div>
+                <a class="button nav-contact" href="#contact">Kontak <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
             </div>
         </div>
-    </section>
-
-    <!-- ============ SKILLS SECTION ============ -->
-    <section class="skills" id="skills">
-        <h2 class="section-title">Technical Expertise</h2>
-        <div class="divider"></div>
-        <p class="section-subtitle">Specialized in modern web technologies and development practices</p>
-
-        <div class="skills-grid">
-            <div class="skill-card fade-in">
-                <div class="skill-icon"><i class="fas fa-code"></i></div>
-                <h3>Backend Development</h3>
-                <div class="skill-items">
-                    <span class="skill-tag">Laravel</span>
-                    <span class="skill-tag">PHP</span>
-                    <span class="skill-tag">JavaScript</span>
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">MySQL</span>
-                    <span class="skill-tag">APIs</span>
-                </div>
-            </div>
-
-            <div class="skill-card fade-in">
-                <div class="skill-icon"><i class="fas fa-palette"></i></div>
-                <h3>Frontend Development</h3>
-                <div class="skill-items">
-                    <span class="skill-tag">Vue.js</span>
-                    <span class="skill-tag">Next.js</span>
-                    <span class="skill-tag">JavaScript</span>
-                    <span class="skill-tag">HTML5</span>
-                    <span class="skill-tag">CSS</span>
-                    <span class="skill-tag">Bootstrap</span>
-                    <span class="skill-tag">Tailwind CSS</span>
-                </div>
-            </div>
-
-            <div class="skill-card fade-in">
-                <div class="skill-icon"><i class="fas fa-tools"></i></div>
-                <h3>Tools & Platforms</h3>
-                <div class="skill-items">
-                    <span class="skill-tag">Git/GitHub</span>
-                    <span class="skill-tag">Azure</span>
-                    <span class="skill-tag">Trello</span>
-                    <span class="skill-tag">Docker</span>
-                    <span class="skill-tag">VS Code</span>
-                    <span class="skill-tag">WordPress</span>
-                    <span class="skill-tag">Roblox Studio</span>
-                </div>
-            </div>
-
-            <div class="skill-card fade-in">
-                <div class="skill-icon"><i class="fas fa-graduation-cap"></i></div>
-                <h3>Teaching & Mentoring</h3>
-                <div class="skill-items">
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">Lua/Roblox</span>
-                    <span class="skill-tag">Game Dev</span>
-                    <span class="skill-tag">Code Review</span>
-                </div>
-            </div>
-
-            <div class="skill-card fade-in">
-                <div class="skill-icon"><i class="fas fa-chess"></i></div>
-                <h3>Soft Skills</h3>
-                <div class="skill-items">
-                    <span class="skill-tag">Agile/Scrum</span>
-                    <span class="skill-tag">Leadership</span>
-                    <span class="skill-tag">Communication</span>
-                    <span class="skill-tag">Problem Solving</span>
-                    <span class="skill-tag">Team Collaboration</span>
-                </div>
-            </div>
-
-            <div class="skill-card fade-in">
-                <div class="skill-icon"><i class="fas fa-language"></i></div>
-                <h3>Languages</h3>
-                <div class="skill-items">
-                    <span class="skill-tag">🇮🇩 Indonesian</span>
-                    <span class="skill-tag">🇺🇸 English</span>
-                    <span class="skill-tag">Limited Working Proficiency</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============ ACHIEVEMENTS SECTION ============ -->
-    <section class="achievements">
-        <h2 class="section-title">Milestones & Achievements</h2>
-        <div class="divider"></div>
-        <p class="section-subtitle">Track record of delivering excellence</p>
-
-        <div class="achievements-grid">
-            <div class="achievement-card fade-in">
-                <div class="achievement-icon">🚀</div>
-                <div class="achievement-number">50+</div>
-                <div class="achievement-label">Projects & Features Delivered</div>
-            </div>
-            <div class="achievement-card fade-in">
-                <div class="achievement-icon">👥</div>
-                <div class="achievement-number">100+</div>
-                <div class="achievement-label">Students Trained</div>
-            </div>
-            <div class="achievement-card fade-in">
-                <div class="achievement-icon">⏱️</div>
-                <div class="achievement-number">5+</div>
-                <div class="achievement-label">Years in Tech</div>
-            </div>
-            <div class="achievement-card fade-in">
-                <div class="achievement-icon">🎯</div>
-                <div class="achievement-number">3</div>
-                <div class="achievement-label">Professional Roles</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============ MINI GAME SECTION ============ -->
-    <section class="game-section" id="playground">
-        <h2 class="section-title">Mini Game</h2>
-        <div class="divider"></div>
-        <p class="section-subtitle">Take a break! Put your skills to the test in this mini-game.</p>
-        <div class="game-card">
-            <h3>🚀 Artemis II</h3>
-
-            <div id="gameArea">
-                <div id="storyOverlay" class="game-overlay">
-                    <div class="story-content">
-                        <h4>Artemis II</h4>
-                        <p>Humans are headed back to the Moon! Command the SLS rocket as you dodge deadly meteors. Grab every star you can to maximize your high score!</p>
-                        <p>Controls: Left/Right Arrow to evade.</p>
-                        <button onclick="startCountdown()" class="btn btn-primary">Start Game</button>
+    </header>
+    <main id="main" tabindex="-1">
+        <section class="hero-stage" aria-labelledby="hero-title">
+            <div class="shell hero">
+                <div class="hero-content">
+                    <p class="location"><span><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 10-8 10S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Bandar Lampung, Indonesia</span><span>Remote</span></p>
+                    <h1 id="hero-title">Ronaldo<span class="name-period" aria-hidden="true">.</span></h1>
+                    <p class="hero-role">Full-Stack Developer</p>
+                    <p class="hero-intro">Saya membangun website untuk menjangkau pelanggan dan aplikasi yang memudahkan tim mengelola pekerjaan sehari-hari.</p>
+                    <div class="hero-actions">
+                        <a class="button primary" href="#contact">Diskusikan proyek <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+                        <a class="button secondary" href="#projects">Lihat proyek <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a>
                     </div>
+                    <p class="eyebrow availability"><span></span>Terbuka untuk proyek freelance</p>
                 </div>
-
-                <div id="countdownOverlay" class="game-overlay" style="display:none;">
-                    <h1 id="countdownText">3</h1>
-                </div>
-
-                <div id="gameOverOverlay" class="game-overlay" style="display:none;">
-                    <h2 id="finalStatus">MISSION FAILED</h2>
-                    <p>Your Score: <span id="finalScore">0</span></p>
-                    <button onclick="resetGame()" class="btn btn-primary">Play Again</button>
-                </div>
-
-                <div id="rocket">
-                    <img src="img/rocket.png" alt="Rocket">
-                </div>
-                
-                <div id="scoreBoard">Stars: <span id="scoreText">0</span></div>
-
-                <div class="game-status">
-                    Time: <span id="time">0</span>s
-                </div>
-            </div>
-
-            <div class="mobile-controls">
-                <button class="ctrl-btn" onmousedown="keys['arrowleft']=true" onmouseup="keys['arrowleft']=false" ontouchstart="keys['arrowleft']=true" ontouchend="keys['arrowleft']=false">
-                    <i class="fas fa-arrow-left"></i>
-                </button>
-                <button class="ctrl-btn" onmousedown="keys['arrowright']=true" onmouseup="keys['arrowright']=false" ontouchstart="keys['arrowright']=true" ontouchend="keys['arrowright']=false">
-                    <i class="fas fa-arrow-right"></i>
-                </button>
-            </div>
-
-            <div class="game-status">
-                Time: <span id="time">0</span>s
-            </div>
-        </div>
-    </section>
-
-    <!-- ============ PROJECTS SECTION ============ -->
-    <section class="projects" id="projects">
-        <h2 class="section-title">Featured Projects</h2>
-        <div class="divider"></div>
-        <p class="section-subtitle">Showcasing my most impactful work</p>
-
-        <div class="projects-grid">
-            <div class="project-card fade-in">
-                <div class="project-image">
-                    <i class="fas fa-database"></i>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">E-Data Research System</h3>
-                    <p class="project-description">
-                        Comprehensive research and community service management system for LP4M IIB Darmajaya. 
-                        Streamlines lecturer projects and enhances institutional efficiency.
-                    </p>
-                    <div class="project-tech">
-                        <span class="project-tech-tag">Laravel</span>
-                        <span class="project-tech-tag">MySQL</span>
-                        <span class="project-tech-tag">Bootstrap</span>
+                <figure class="portrait">
+                    <svg width="0" height="0" class="portrait-mask" aria-hidden="true">
+                        <defs>
+                            <!-- Silhouette traced against the 327 × 400 preview of me.JPG. -->
+                            <clipPath id="portrait-outline" clipPathUnits="objectBoundingBox">
+                                <path transform="scale(.0030581 .0025)" d="M59 400 L65 354 Q44 351 41 346 Q35 332 36 306 Q34 288 42 260 L49 235 54 209 Q57 202 57 184 Q58 176 68 176 L77 175 101 167 Q106 162 123 158 L132 148 Q125 137 124 126 L120 125 120 118 Q110 95 118 96 L122 100 120 78 118 65 Q120 47 127 39 L141 27 Q152 20 165 25 L180 29 200 39 Q214 49 211 70 L204 101 Q213 94 211 104 L207 121 Q206 130 199 128 L194 148 201 155 Q214 161 221 170 L251 176 Q261 178 260 193 L264 205 268 224 269 249 Q279 269 275 295 L275 315 Q269 342 257 347 L264 372 268 400 Z"/>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    <div class="portrait-window" data-parallax>
+                        <img src="./img/portrait.webp" srcset="./img/portrait-small.webp 420w, ./img/portrait.webp 840w" sizes="(min-width: 1400px) 560px, (min-width: 820px) 41vw, (min-width: 600px) 500px, 90vw" width="840" height="1027" alt="Ronaldo" fetchpriority="high">
                     </div>
-                    <div class="project-links">
-                        <a href="https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=5JNZMz0AAAAJ&citation_for_view=5JNZMz0AAAAJ:Zph67rFs4hoC" class="project-link project-link-primary" target="_blank">Learn More</a>
-                    </div>
+                </figure>
+            </div>
+        </section>
+        <dl class="shell trust"><div><dt>Tahun pengalaman</dt><dd class="metric-value" data-start="2021-01">5+</dd><dd>Sejak Januari 2021</dd></div><div><dt>Proyek pilihan</dt><dd class="metric-value">02</dd><dd>Website & platform asesmen</dd></div><div><dt>Aplikasi bisnis</dt><dd class="metric-value" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 4l-4 16"/></svg></dd><dd>Fitur baru & maintenance</dd></div></dl>
+        <section id="projects" class="project-section">
+            <div class="shell section">
+                <header class="section-head"><p class="eyebrow">Portofolio</p><h2>Proyek pilihan</h2></header>
+                <div class="project-list">
+        <article class="project reveal">
+            <div class="project-art art-kapal" data-parallax aria-hidden="true">
+                <span class="art-caption">Kapal Api Group</span>
+                <span class="sculpture"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i></span>
+                <span class="art-monogram">KA</span>
+            </div>
+            <div class="project-content">
+                <p class="eyebrow">Website perusahaan</p>
+                <h3>Kapal Api Group</h3>
+                <p>Saya membangun website perusahaan dengan WordPress dan memperkuat keamanan situsnya.</p>
+                <p class="outcome"><strong>Hasil</strong> Masalah spam pada situs berhasil diatasi.</p>
+                <p class="stack">WordPress · CSS</p>
+                <details><summary>Baca studi kasus<span class="plus" aria-hidden="true"></span></summary><dl class="case-body"><dt>Tantangan</dt><dd>Kapal Api Group membutuhkan website untuk memperkenalkan bisnisnya sekaligus mengatasi gangguan spam.</dd><dt>Kontribusi & solusi</dt><dd>Saya mengembangkan website dari awal, menelusuri sumber spam, lalu memperbaiki celah yang menyebabkannya.</dd></dl></details>
+                <a class="text-link" href="https://kapalapi.com/">Kunjungi website <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+            </div>
+        </article>
+        <article class="project reveal">
+            <div class="project-art art-hr" data-parallax aria-hidden="true">
+                <span class="art-caption">Human Care Consulting</span>
+                <span class="sculpture"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i></span>
+                <span class="art-monogram">HR</span>
+            </div>
+            <div class="project-content">
+                <p class="eyebrow">Platform asesmen</p>
+                <h3>HR Integrated Assessment System</h3>
+                <p>Di Human Care Consulting, saya mengembangkan platform asesmen untuk konsultan HR dan klien perusahaan.</p>
+                <p class="outcome"><strong>Hasil</strong> Konsultan bisa meninjau hasil analisis secara real time.</p>
+                <p class="stack">Laravel · Vue.js · MySQL</p>
+                <details><summary>Baca studi kasus<span class="plus" aria-hidden="true"></span></summary><dl class="case-body"><dt>Tantangan</dt><dd>Konsultan HR perlu meninjau data peserta selama asesmen berlangsung.</dd><dt>Kontribusi & solusi</dt><dd>Saya menyempurnakan alur pencatatan data peserta dan mengintegrasikannya dengan fitur analisis perilaku.</dd></dl></details>
+                <a class="text-link" href="https://www.linkedin.com/company/humancareconsulting/">Lihat profil Human Care Consulting <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+            </div>
+        </article></div>
+                <a class="text-link projects-cta" href="#contact">Diskusikan proyek <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+            </div>
+        </section>
+        <section id="services" class="shell section">
+            <header class="section-head"><p class="eyebrow">Layanan</p><h2>Apa yang bisa saya bantu?</h2></header>
+            <ul class="service-grid"><li class="service reveal"><span class="service-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 13h4m-4 3h8"/></svg></span><h3>Pengembangan website</h3><p>Saya membuat landing page dan website perusahaan agar calon pelanggan mudah memahami layanan Anda dan menghubungi tim, termasuk dari ponsel.</p></li><li class="service reveal"><span class="service-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11m3-7h5m-5 3h5"/></svg></span><h3>Aplikasi web khusus</h3><p>Tim Anda masih bolak-balik membuka spreadsheet? Saya membuat dashboard atau aplikasi internal agar data dan pekerjaan harian bisa dikelola di satu tempat.</p></li><li class="service reveal"><span class="service-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6a5 5 0 0 0-6 6L3.8 16.2a2.8 2.8 0 0 0 4 4L12 16a5 5 0 0 0 6-6l-3 3-4-4Z"/></svg></span><h3>Bug fixing & maintenance</h3><p>Kalau website lambat atau ada fitur yang bermasalah, saya telusuri penyebabnya, perbaiki, lalu bantu rilis pembaruannya.</p></li><li class="service reveal"><span class="service-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M6 9v6a3 3 0 0 0 3 3h6m-2-12h5v5"/></svg></span><h3>Otomatisasi & integrasi</h3><p>Saya menghubungkan aplikasi lewat API agar tim tak perlu menyalin data atau menyusun laporan yang sama berulang kali. Untuk fitur AI, kita sepakati dulu data apa yang boleh diproses.</p></li></ul>
+        </section>
+        <section id="about" class="shell section about">
+            <header class="section-head"><p class="eyebrow">Tentang</p><h2>Developer dan pengajar.</h2></header>
+            <div class="about-content reveal"><p>Sejak Januari 2021, saya bekerja penuh waktu sebagai Full-Stack Developer di Human Care Consulting. Saya mengembangkan fitur, menangani kendala pada aplikasi yang sudah digunakan klien, dan menulis dokumentasi agar tim lebih mudah merawatnya.</p><p>Mengajar Python dan Roblox Lua di Kodland melatih saya menjelaskan hal teknis dengan bahasa sederhana. Saat berdiskusi dengan klien, saya mulai dari cara kerja tim mereka sebelum mengusulkan teknologi.</p><a class="text-link" href="#experience">Pengalaman profesional <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a></div>
+            <div id="skills" class="expertise"><h3>Keahlian teknis</h3><dl><div><dt>Frontend</dt><dd>Vue.js · Next.js · JavaScript · HTML · CSS · Bootstrap · Tailwind CSS</dd></div><div><dt>Backend</dt><dd>Laravel · PHP · Python</dd></div><div><dt>Database & API</dt><dd>MySQL · API</dd></div><div><dt>Alat pengembangan</dt><dd>Git/GitHub · Trello · VS Code</dd></div><div><dt>Deployment & pemeliharaan</dt><dd>Azure · Docker · WordPress</dd></div><div><dt>Pengajaran & mentoring</dt><dd>Python · Lua · Roblox Studio · Code review</dd></div></dl></div>
+        </section>
+        <section id="experience" class="shell section experience">
+            <h2>Pengalaman profesional</h2>
+            <ol class="timeline"><li class="reveal"><p class="eyebrow">Jan 2021 – sekarang · Penuh waktu</p><div><h3>Full-Stack Developer</h3><a class="text-link" href="https://www.linkedin.com/company/humancareconsulting/">Human Care Consulting <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></a><p>Mengembangkan fitur, menyelesaikan bug, dan menstandarkan dokumentasi teknis untuk platform bisnis.</p></div></li><li class="reveal"><p class="eyebrow">Agu 2022 – sekarang · Paruh waktu</p><div><h3>Tutor Python & Roblox Lua</h3><a class="text-link" href="https://www.kodland.org/">Kodland <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></a><p>Membimbing siswa membuat program dan game, melatih pemecahan masalah, dan menyusun laporan kemajuan belajar.</p></div></li><li class="reveal"><p class="eyebrow">Apr 2023 – sekarang · Paruh waktu</p><div><h3>Technical Support Manager</h3><a class="text-link" href="https://www.kodland.org/">Kodland <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></a><p>Mengelola operasional teknis kelas digital, membantu tutor dan siswa menyelesaikan kendala, serta menyusun laporan analitis.</p></div></li></ol>
+        </section>
+        <section class="process-section">
+            <div class="shell section">
+                <h2>Cara kita bekerja</h2>
+                <ol class="steps"><li class="reveal"><h3>Diskusi proyek</h3><p>Kita membahas kebutuhan, pengguna, dan masalah yang ingin Anda selesaikan.</p></li><li class="reveal"><h3>Kebutuhan & ruang lingkup</h3><p>Kita menentukan prioritas, fitur, dan kriteria hasil.</p></li><li class="reveal"><h3>Proposal & kesepakatan</h3><p>Anda meninjau biaya, jadwal, dan cakupan sebelum pekerjaan dimulai.</p></li><li class="reveal"><h3>Pengembangan</h3><p>Saya mengerjakan fitur sesuai prioritas dan memberi kabar tentang progresnya.</p></li><li class="reveal"><h3>Review & pengujian</h3><p>Kita meninjau hasil dan menguji alur utama sebelum rilis.</p></li><li class="reveal"><h3>Serah terima & dukungan</h3><p>Kita meninjau hasil akhir dan membahas dukungan yang diperlukan setelah rilis.</p></li></ol>
+            </div>
+        </section>
+        <section class="shell section faq">
+            <h2>Pertanyaan umum</h2>
+            <div class="faq-list"><details><summary>Proyek seperti apa yang Anda tangani?<span class="plus" aria-hidden="true"></span></summary><p>Website bisnis, aplikasi web internal, perbaikan sistem yang sudah berjalan, serta otomatisasi dan integrasi API.</p></details><details><summary>Bisa memperbaiki website atau aplikasi yang sudah ada?<span class="plus" aria-hidden="true"></span></summary><p>Bisa. Saya akan meninjau kondisi sistem dan kendalanya, lalu membahas opsi perbaikan yang sesuai.</p></details><details><summary>Bisa bekerja sama secara remote?<span class="plus" aria-hidden="true"></span></summary><p>Ya. Saya berbasis di Bandar Lampung dan terbuka untuk kolaborasi jarak jauh.</p></details><details><summary>Berapa biaya proyek?<span class="plus" aria-hidden="true"></span></summary><p>Biaya bergantung pada fitur, integrasi, dan kondisi sistem saat ini. Setelah kita membahas kebutuhan utama, saya bisa memberikan estimasi.</p></details><details><summary>Bagaimana cara memulai?<span class="plus" aria-hidden="true"></span></summary><p>Hubungi saya dan ceritakan tujuan, kebutuhan utama, serta target waktu jika sudah ada.</p></details><details><summary>Apakah ada dukungan setelah peluncuran?<span class="plus" aria-hidden="true"></span></summary><p>Dukungan setelah rilis bisa dibahas dalam proposal, termasuk cakupan dan durasinya.</p></details></div>
+        </section>
+        <section id="contact" class="contact-section">
+            <div class="shell section contact">
+                <div>
+                    <header class="section-head"><p class="eyebrow">Kontak</p><h2>Apa yang ingin Anda bangun atau perbaiki?</h2><p class="section-intro">Ceritakan tujuan Anda dan kendala yang sedang dihadapi. Kalau sudah ada website atau aplikasi, Anda bisa menyertakan tautannya.</p></header>
+                    <a class="button primary" href="mailto:ronaldotech09@gmail.com?subject=Diskusi%20proyek%20web&amp;body=Halo%20Ronaldo%2C%20saya%20ingin%20berdiskusi%20tentang%20proyek%20berikut.">Kirim email <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+                </div>
+                <div class="contact-links">
+                    <a class="email-address text-link" href="mailto:ronaldotech09@gmail.com?subject=Diskusi%20proyek%20web&amp;body=Halo%20Ronaldo%2C%20saya%20ingin%20berdiskusi%20tentang%20proyek%20berikut.">ronaldotech09@gmail.com <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+                    <div class="socials"><a class="text-link" href="https://www.linkedin.com/in/muhammad-ronaldo-9522371b3/">LinkedIn <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></a><a class="text-link" href="https://github.com/mronaldo09">GitHub <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></a><a class="text-link" href="https://www.instagram.com/ronaldo_rldo/">Instagram <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></a></div>
                 </div>
             </div>
-
-            <div class="project-card fade-in">
-                <div class="project-image" style="background: linear-gradient(135deg, #EC4899 0%, #F97316 100%);">
-                    <i class="fas fa-users-cog"></i>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">HR Integrated Assessment System</h3>
-                    <p class="project-description">
-                        Developed/Optimized a digital assessment platform for HR consulting, enabling seamless data capture and real-time behavioral analytics for corporate clients.
-                    </p>
-                    <div class="project-tech">
-                        <span class="project-tech-tag">Laravel</span>
-                        <span class="project-tech-tag">Vue.js</span>
-                        <span class="project-tech-tag">MySQL</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://humancareconsulting.com" class="project-link project-link-primary" target="_blank">Learn More</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card fade-in">
-                <div class="project-image" style="background: linear-gradient(135deg, #10B981 0%, #06B6D4 100%);">
-                    <i class="fas fa-industry"></i>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">Corporate Digital Platform & Security Hardening: Kapal Api Group</h3>
-                    <p class="project-description">
-                        Developed Kapal Api’s corporate website from the ground up while implementing advanced security hardening. 
-                        I successfully restored the brand’s digital integrity by resolving critical spam vulnerabilities and delivering a secure, high-performance professional platform.
-                    </p>
-                    <div class="project-tech">
-                        <span class="project-tech-tag">WordPress</span>
-                        <span class="project-tech-tag">Backend & Ops</span>
-                        <span class="project-tech-tag">CSS</span>
-                        <span class="project-tech-tag">Security & Maintenance</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://kapalapi.com" class="project-link project-link-primary" target="_blank">Learn More</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============ EXPERIENCE SECTION ============ -->
-    <section class="experience" id="experience">
-        <h2 class="section-title">Professional Journey</h2>
-        <div class="divider"></div>
-        <p class="section-subtitle">Building expertise across diverse roles and industries</p>
-
-        <div class="timeline">
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="experience-content">
-                    <div class="experience-card">
-                        <div class="experience-title">Full-Stack Developer</div>
-                        <div class="experience-company">Human Care Consulting</div>
-                        <div class="experience-date">January 2021 - Present • 5+ Years - (Full-time)</div>
-                        <div class="experience-description">
-                            Accelerating platform growth through strategic feature development, proactive bug resolution, and the creation of standardized technical documentation to ensure system scalability.
-                        </div>
-                        <a href="https://www.humancareconsulting.com" target="_blank" class="experience-link">
-                            <i class="fas fa-globe"></i> Visit Company
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="experience-content">
-                    <div class="experience-card">
-                        <div class="experience-title">Python & Roblox Lua Tutor</div>
-                        <div class="experience-company">Kodland</div>
-                        <div class="experience-date">August 2022 - Present • 2+ Years - (Part-time)</div>
-                        <div class="experience-description">
-                            Mentoring students in Python and Roblox (Lua) development, guiding them through complex logical problem-solving, and delivering data-driven progress reports to track their journey in game design and programming.
-                        </div>
-                        <a href="https://www.kodland.org" target="_blank" class="experience-link">
-                            <i class="fas fa-globe"></i> Visit Company
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="experience-content">
-                    <div class="experience-card">
-                        <div class="experience-title">Technical Support Manager</div>
-                        <div class="experience-company">Kodland</div>
-                        <div class="experience-date">April 2023 - Present • 2+ Years - (Part-time)</div>
-                        <div class="experience-description">
-                            Overseeing end-to-end technical operations for digital classrooms, resolving complex technical issues for tutors and students, and delivering comprehensive analytical reports to ensure seamless learning experiences.
-                        </div>
-                        <a href="https://www.kodland.org" target="_blank" class="experience-link">
-                            <i class="fas fa-globe"></i> Visit Company
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============ CONTACT SECTION ============ -->
-    <section class="contact" id="contact">
-        <h2 class="section-title">Ready to Work Together?</h2>
-        <div class="divider"></div>
-        <p class="section-subtitle">Let's discuss your next project or opportunity</p>
-
-        <div class="contact-content">
-            <p style="font-size: 1.1rem; margin: 2rem 0;">
-                I'm always interested in hearing about new projects and opportunities. 
-                Feel free to reach out through any of the channels below.
-            </p>
-
-            <a href="mailto:ronaldotech09@gmail.com" class="contact-email">
-                ronaldotech09@gmail.com
-            </a>
-
-            <div class="social-links">
-                <a href="https://linkedin.com/in/muhammad-ronaldo-9522371b3/" target="_blank" class="social-link" title="LinkedIn">
-                    <i class="fab fa-linkedin-in"></i>
-                </a>
-                <a href="https://github.com/mronaldo09" target="_blank" class="social-link" title="GitHub">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="https://instagram.com/ronaldo_rldo/" target="_blank" class="social-link" title="Instagram">
-                    <i class="fab fa-instagram"></i>
-                </a>
-            </div>
-
-            <div class="contact-buttons">
-                <a href="mailto:ronaldotech09@gmail.com" class="btn btn-primary">
-                    <i class="fas fa-envelope"></i> Send Email
-                </a>
-                <a href="https://linkedin.com/in/muhammad-ronaldo-9522371b3/" target="_blank" class="btn btn-secondary">
-                    <i class="fab fa-linkedin-in"></i> Connect on LinkedIn
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============ FOOTER ============ -->
-    <footer>
-        <p>&copy; 2026 Muhammad Ronaldo. All rights reserved. 🚀</p>
-        <!-- <p style="margin-top: 0.5rem; font-size: 0.9rem;">Based in Lampung, Indonesia</p> -->
-    </footer>
-
-    <script src="scripts/game.js"></script>
-    <script src="scripts/script.js"></script>
+        </section>
+    </main>
+    <footer class="shell footer"><span>© Ronaldo</span><a class="text-link" href="#home">Kembali ke atas <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5m-6 6 6-6 6 6"/></svg></a></footer>
+    <div class="welcome" hidden>
+        <p class="welcome-name" aria-hidden="true">Ronaldo<span>.</span></p>
+        <p class="welcome-greeting" aria-hidden="true"><span class="welcome-word"></span></p>
+        <button type="button" class="welcome-skip">Lewati sapaan <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></button>
+    </div>
 </body>
 </html>
