@@ -65,8 +65,8 @@ function playWelcome() {
     const skip = welcome.querySelector('.welcome-skip');
     const hero = document.querySelector('.hero-stage');
     const greetings = document.documentElement.lang === 'id'
-        ? ['Halo', 'Hello', 'Bonjour', 'Selamat datang']
-        : ['Hello', 'Halo', 'Bonjour', 'Welcome'];
+        ? ['Halo', 'Hello', 'Hola', 'Selamat datang']
+        : ['Hello', 'Halo', 'Hola', 'Welcome'];
     const handler = new AbortController();
     const options = { signal: handler.signal };
     let current = 0;
